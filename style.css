@@ -1,0 +1,51 @@
+/* Загальні стилі */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+}
+
+/* Шапка і підвал */
+header,
+footer {
+    background-color: #004917;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Grid-контейнер */
+.poster {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Картки */
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+    transition: 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Hover-ефект */
+.card:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Для великих екранів (додаткове завдання) */
+@media (min-width: 1200px) {
+    .poster {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+.card img{
+    width: 100%;
+}
